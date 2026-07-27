@@ -1,121 +1,54 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
+import foto from './assets/persona.png'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className="tarjeta">
+      <h1>HOJA DE VIDA APRENDIZ</h1>
 
-      <div className="ticks"></div>
+      <p className="subtitulo">
+        Daniela Zambrano - Análisis y Desarrollo de Software
+      </p>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+      <img src={foto} alt="Foto de perfil" />
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+      <div className="bloque-texto">
+        <h3>Información Personal</h3>
+
+        <p><strong>Nombre:</strong> Lin Sai Daniela Zambrano Hernández</p>
+
+        <p><strong>Edad:</strong> 20 años</p>
+
+        <p><strong>Ciudad:</strong> Bogotá</p>
+
+        <p><strong>Correo:</strong> linzambrano16@gmail.com</p>
+
+        <p><strong>Programa:</strong> Análisis y Desarrollo de Software</p>
+      </div>
+
+      <div className="bloque-texto">
+        <h3>Cursos realizados</h3>
+
+        <ul>
+          <li>English Does Work Level 1</li>
+          <li>English Does Work Level 2</li>
+          <li>English Does Work Level 3</li>
+        </ul>
+      </div>
+
+      <div className="bloque-texto">
+        <h3>Objetivo profesional</h3>
+
+        <p>
+          Deseo aprender React porque es una tecnología muy utilizada para crear
+          aplicaciones web modernas e interactivas. Me gustaría utilizarlo en
+          proyectos de desarrollo de software para construir interfaces
+          dinámicas, atractivas y fáciles de usar.
+        </p>
+      </div>
+
+      <button>Conoce más sobre mí</button>
+    </div>
   )
 }
 
