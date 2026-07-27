@@ -1,8 +1,17 @@
+import { useState } from 'react'
 import foto from './assets/persona.png'
+import Header from './components/header'
+import Perfil from './components/perfil'
 import './App.css'
 
 function App() {
   return (
+    <>
+    <div className="contenedor">
+        <Header/>
+        <Perfil/>
+    </div>
+ 
     <div className="tarjeta">
       <h1>HOJA DE VIDA APRENDIZ</h1>
 
@@ -49,6 +58,7 @@ function App() {
 
       <button>Conoce más sobre mí</button>
     </div>
+    </>
   )
 }
 
