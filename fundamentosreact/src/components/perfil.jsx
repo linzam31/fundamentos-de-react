@@ -1,13 +1,16 @@
-function Perfil (){datos
+import foto from "../assets/persona.png"
+
+function Perfil (){
 return(
     <section>
         <div className="datos">
         <h3>Información Personal</h3>
-        <p><strong>Nombre:</strong> Lin Sai Daniela Zambrano Hernández</p>
-        <p><strong>Edad:</strong> 20 años</p>
-        <p><strong>Ciudad:</strong> Bogotá</p>
-        <p><strong>Correo:</strong> linzambrano16@gmail.com</p>
-        <p><strong>Programa:</strong> Análisis y Desarrollo de Software</p>
+        <img src={foto} alt="foto perfil" width="250" />
+        <p>Lin Sai Daniela Zambrano Hernández</p>
+        <p>20 años</p>
+        <p>Bogotá</p>
+        <p>linzambrano16@gmail.com</p>
+        <p>Análisis y Desarrollo de Software</p>
       </div>
     </section>
 
